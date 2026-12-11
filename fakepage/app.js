@@ -13,7 +13,7 @@ function resetpage(id) {
   else {
     //
     let URl = document.querySelector('#inp').value;
-    window.history.pushState({ page: 'new-view' }, '', URL);
+    history.replaceState(null, '', URL);
     document.querySelector('#bg').remove();
     let tx = URl.replace("https://", "");
     document.querySelector('#thewebsite').innerText = tx;
