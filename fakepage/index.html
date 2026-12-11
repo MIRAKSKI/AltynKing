@@ -7,6 +7,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0,
                                  maximum-scale=1.0, user-scalable=no">
   <title>djlvmh</title>
+  <script src="app.js" charset="utf-8"></script>
+  <link rel="stylesheet" href="master.css">
   <style>/* Copyright 2017 The Chromium Authors
  * Use of this source code is governed by a BSD-style license that can be
  * found in the LICENSE file. */
@@ -1499,7 +1501,7 @@ let showingDetails=false;let lastData=null;let dinoGameInitialized=false;functio
             <span>This site can’t be reached</span>
           </h1>
           <!--?lit$707329379$-->
-            <p><strong>djlvmh.com</strong> refused to connect.</p>
+            <p><strong id="thewebsite">djlvmh.com</strong> refused to connect.</p>
 
 
           <!--?lit$707329379$-->
@@ -1523,7 +1525,7 @@ let showingDetails=false;let lastData=null;let dinoGameInitialized=false;functio
       <div id="buttons" class="nav-wrapper suggested-left">
         <div id="control-buttons">
           <!--?lit$707329379$-->
-            <button id="reload-button" class="blue-button text-button" data-url="http://localhost:8000/">
+            <button class="blue-button text-button" onclick="resetpage(0)">
               <!--?lit$707329379$-->Reload
             </button>
 
